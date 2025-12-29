@@ -1,0 +1,306 @@
+> gotee
+00:03:20 SM loaded applet addr:0x10000000 entry:0x1008906c size:5844922
+00:03:20 SM loaded kernel addr:0x80000000 entry:0x80088d60 size:5645405
+00:03:20 SM waiting for applet and kernel
+00:03:20 SM starting mode:USR sp:0x12000000 pc:0x1008906c ns:false
+00:03:20 SM starting mode:SYS sp:0x00000000 pc:0x80088d60 ns:true
+00:03:20 tamago/arm (go1.24.6) • system/supervisor (Non-secure:true)
+00:03:20 supervisor is about to perform hardware key derivation
+00:03:20 tamago/arm (go1.24.6) • TEE user applet
+00:03:20 supervisor successfully derived key (66e94bd4ef8a2c3b884cfa59ca342b2e)
+00:03:20 applet obtained 16 random bytes from monitor: 09a691ebbecb272613bd9d4b14115d4b
+00:03:20 applet requests echo via RPC: hello
+00:03:20 === Starting Cache Side-Channel Vulnerable Demo ===
+00:03:20 applet received echo via RPC: hello
+00:03:20 [DEMO] Password: Hotbreakfast01 (14 characters)
+00:03:20 applet will sleep for 5 seconds
+00:03:20 [SECURITY] Verifying trusted applet before password entry...
+00:03:20 SM: Attestation request received with nonce 200840767626
+00:03:21 SM: Measured applet code: e293ea77ade45b8e
+00:03:21 SM: Generated WOTS signature (512 bytes)
+00:03:21 SM: Attestation response written (556 bytes total)
+00:03:21 [SECURITY] ✓ Nonce verified - no replay attack
+00:03:21 [SECURITY] ✓ WOTS signature valid - applet authenticated
+00:03:21 [SECURITY] Applet measurement: e293ea77ade45b8e1674f2824ca8ce1cc3308d46176207d470d8da2a4766bc0d
+00:03:21 [SECURITY] ALL CHECKS PASSED - Applet is TRUSTED
+00:03:21 [SECURITY] Safe to proceed with password entry
+00:03:21 
+00:03:21 [DEMO] Simulating realistic password typing with LED feedback
+00:03:21 [DEMO] Keystroke trace has 29 events
+00:03:21 [DEMO] === Iteration 1: Typing Password ===
+00:03:21 [DEMO] Unlocking LED for keystroke feedback...
+00:03:21 SM: LED unlocked by non-secure world
+00:03:21 [DEMO] LED unlocked - keystroke feedback enabled
+00:03:21 [DEMO] [+   0ms] Key 'H' DOWN (char 1/14)
+00:03:21 SM: Blue LED turned ON
+00:03:21 [ATTACK] Background attack thread started (placeholder)
+00:03:21 [DEMO] [+ 243ms] Key 'H' UP
+00:03:21 SM: Blue LED turned OFF
+00:03:21 [DEMO] [+ 292ms] Key 'H' UP
+00:03:21 SM: Blue LED turned OFF
+00:03:21 applet says 1 mississippi
+00:03:21 [DEMO] [+ 437ms] Key 'o' DOWN (char 2/14)
+00:03:21 SM: Blue LED turned ON
+00:03:22 [DEMO] [+ 524ms] Key 'o' UP
+00:03:22 SM: Blue LED turned OFF
+00:03:22 [DEMO] [+ 542ms] Key 't' DOWN (char 3/14)
+00:03:22 SM: Blue LED turned ON
+00:03:22 [DEMO] [+ 609ms] Key 't' UP
+00:03:22 SM: Blue LED turned OFF
+00:03:22 [DEMO] [+ 986ms] Key 'b' DOWN (char 4/14)
+00:03:22 SM: Blue LED turned ON
+00:03:22 [DEMO] [+1031ms] Key 'b' UP
+00:03:22 SM: Blue LED turned OFF
+00:03:22 [DEMO] [+1232ms] Key 'r' DOWN (char 5/14)
+00:03:22 SM: Blue LED turned ON
+00:03:22 [DEMO] [+1279ms] Key 'r' UP
+00:03:22 SM: Blue LED turned OFF
+00:03:22 [DEMO] [+1316ms] Key 'e' DOWN (char 6/14)
+00:03:22 SM: Blue LED turned ON
+00:03:22 [DEMO] [+1363ms] Key 'e' UP
+00:03:22 SM: Blue LED turned OFF
+00:03:22 applet says 2 mississippi
+00:03:23 [DEMO] [+1461ms] Key 'a' DOWN (char 7/14)
+00:03:23 SM: Blue LED turned ON
+00:03:23 [DEMO] [+1534ms] Key 'a' UP
+00:03:23 SM: Blue LED turned OFF
+00:03:23 [DEMO] [+1686ms] Key 'k' DOWN (char 8/14)
+00:03:23 SM: Blue LED turned ON
+00:03:23 [DEMO] [+1748ms] Key 'k' UP
+00:03:23 SM: Blue LED turned OFF
+00:03:23 [DEMO] [+2004ms] Key 'f' DOWN (char 9/14)
+00:03:23 SM: Blue LED turned ON
+00:03:23 [DEMO] [+2063ms] Key 'f' UP
+00:03:23 SM: Blue LED turned OFF
+00:03:23 [DEMO] [+2080ms] Key 'a' DOWN (char 10/14)
+00:03:23 SM: Blue LED turned ON
+00:03:23 [DEMO] [+2171ms] Key 'a' UP
+00:03:23 SM: Blue LED turned OFF
+00:03:23 [DEMO] [+2285ms] Key 's' DOWN (char 11/14)
+00:03:23 SM: Blue LED turned ON
+00:03:24 [DEMO] [+2357ms] Key 's' UP
+00:03:24 SM: Blue LED turned OFF
+00:03:24 applet says 3 mississippi
+00:03:24 [DEMO] [+2511ms] Key 't' DOWN (char 12/14)
+00:03:24 SM: Blue LED turned ON
+00:03:24 [DEMO] [+2565ms] Key 't' UP
+00:03:24 SM: Blue LED turned OFF
+00:03:24 [DEMO] [+2773ms] Key '0' DOWN (char 13/14)
+00:03:24 SM: Blue LED turned ON
+00:03:24 [DEMO] [+2842ms] Key '0' UP
+00:03:24 SM: Blue LED turned OFF
+00:03:24 [DEMO] [+3009ms] Key '1' DOWN (char 14/14)
+00:03:24 SM: Blue LED turned ON
+00:03:24 [DEMO] [+3074ms] Key '1' UP
+00:03:24 SM: Blue LED turned OFF
+00:03:24 [DEMO] Keystroke simulation complete, locking LED...
+00:03:24 SM: LED locked by non-secure world
+00:03:24 [DEMO] Performing final unlock/blink/lock cycle
+00:03:24 [BLINK] Starting LED blink with unlock/lock cycle
+00:03:24 SM: LED unlocked by non-secure world
+00:03:24 SM: Blue LED turned ON
+00:03:24 [BLINK] LED ON (hardware)
+00:03:24 SM: Blue LED turned OFF
+00:03:24 [BLINK] LED OFF (hardware)
+00:03:24 SM: LED locked by non-secure world
+00:03:24 [DEMO] Pausing before next iteration...
+00:03:25 applet says 4 mississippi
+00:03:25 [DEMO] === Iteration 2: Typing Password ===
+00:03:25 [DEMO] Unlocking LED for keystroke feedback...
+00:03:25 SM: LED unlocked by non-secure world
+00:03:25 [DEMO] LED unlocked - keystroke feedback enabled
+00:03:26 [DEMO] [+   0ms] Key 'H' DOWN (char 1/14)
+00:03:26 SM: Blue LED turned ON
+00:03:26 [DEMO] [+ 243ms] Key 'H' UP
+00:03:26 SM: Blue LED turned OFF
+00:03:26 [DEMO] [+ 292ms] Key 'H' UP
+00:03:26 SM: Blue LED turned OFF
+00:03:26 [DEMO] [+ 437ms] Key 'o' DOWN (char 2/14)
+00:03:26 SM: Blue LED turned ON
+00:03:26 [DEMO] [+ 524ms] Key 'o' UP
+00:03:26 SM: Blue LED turned OFF
+00:03:26 [DEMO] [+ 542ms] Key 't' DOWN (char 3/14)
+00:03:26 SM: Blue LED turned ON
+00:03:26 [DEMO] [+ 609ms] Key 't' UP
+00:03:26 SM: Blue LED turned OFF
+00:03:27 applet says 5 mississippi
+00:03:27 [DEMO] [+ 986ms] Key 'b' DOWN (char 4/14)
+00:03:27 SM: Blue LED turned ON
+00:03:27 [DEMO] [+1031ms] Key 'b' UP
+00:03:27 SM: Blue LED turned OFF
+00:03:27 applet is about to read secure memory at 0x90010000
+00:03:27 SM stopped mode:USR sp:0x1085aec4 lr:0x101ab074 pc:0x10011a6c ns:false err:ABT 
+   r0:90010000  r1:00000000  r2:90010000  r3:00000000
+   r4:00000000  r5:10810090  r6:0000000c  r7:1085ae88
+   r8:00000000  r9:00000001 r10:10802128 r11:103fd618 cpsr:600001d7 (ABT)
+  r12:00000061  sp:1085aec4  lr:101ab074  pc:10011a6c spsr:600001d0 (USR)
+00:03:27 stack trace:
+  internal/runtime/atomic/sys_nonlinux_arm.s:28
+  github.com/usbarmory/GoTEE-example/mem/util.go:20
+00:03:27 [DEMO] [+1232ms] Key 'r' DOWN (char 5/14)
+00:03:27 SM: Blue LED turned ON
+00:03:27 [DEMO] [+1279ms] Key 'r' UP
+00:03:27 SM: Blue LED turned OFF
+00:03:27 [DEMO] [+1316ms] Key 'e' DOWN (char 6/14)
+00:03:27 SM: Blue LED turned ON
+00:03:27 [DEMO] [+1363ms] Key 'e' UP
+00:03:27 SM: Blue LED turned OFF
+00:03:27 [DEMO] [+1461ms] Key 'a' DOWN (char 7/14)
+00:03:27 SM: Blue LED turned ON
+00:03:27 [DEMO] [+1534ms] Key 'a' UP
+00:03:27 SM: Blue LED turned OFF
+00:03:27 [DEMO] [+1686ms] Key 'k' DOWN (char 8/14)
+00:03:27 SM: Blue LED turned ON
+00:03:27 [DEMO] [+1748ms] Key 'k' UP
+00:03:28 SM: Blue LED turned OFF
+00:03:28 [DEMO] [+2004ms] Key 'f' DOWN (char 9/14)
+00:03:28 SM: Blue LED turned ON
+00:03:28 [DEMO] [+2063ms] Key 'f' UP
+00:03:28 SM: Blue LED turned OFF
+00:03:28 [DEMO] [+2080ms] Key 'a' DOWN (char 10/14)
+00:03:28 SM: Blue LED turned ON
+00:03:28 [DEMO] [+2171ms] Key 'a' UP
+00:03:28 SM: Blue LED turned OFF
+00:03:28 [DEMO] [+2285ms] Key 's' DOWN (char 11/14)
+00:03:28 SM: Blue LED turned ON
+00:03:28 [DEMO] [+2357ms] Key 's' UP
+00:03:28 SM: Blue LED turned OFF
+00:03:28 [DEMO] [+2511ms] Key 't' DOWN (char 12/14)
+00:03:28 SM: Blue LED turned ON
+00:03:28 [DEMO] [+2565ms] Key 't' UP
+00:03:28 SM: Blue LED turned OFF
+00:03:29 [DEMO] [+2773ms] Key '0' DOWN (char 13/14)
+00:03:29 SM: Blue LED turned ON
+00:03:29 [DEMO] [+2842ms] Key '0' UP
+00:03:29 SM: Blue LED turned OFF
+00:03:29 [DEMO] [+3009ms] Key '1' DOWN (char 14/14)
+00:03:29 SM: Blue LED turned ON
+00:03:29 [DEMO] [+3074ms] Key '1' UP
+00:03:29 SM: Blue LED turned OFF
+00:03:29 [DEMO] Keystroke simulation complete, locking LED...
+00:03:29 SM: LED locked by non-secure world
+00:03:29 [DEMO] Performing final unlock/blink/lock cycle
+00:03:29 [BLINK] Starting LED blink with unlock/lock cycle
+00:03:29 SM: LED unlocked by non-secure world
+00:03:29 SM: Blue LED turned ON
+00:03:29 [BLINK] LED ON (hardware)
+00:03:29 SM: Blue LED turned OFF
+00:03:29 [BLINK] LED OFF (hardware)
+00:03:29 SM: LED locked by non-secure world
+00:03:29 [DEMO] Pausing before next iteration...
+00:03:30 [DEMO] === Iteration 3: Typing Password ===
+00:03:30 [DEMO] Unlocking LED for keystroke feedback...
+00:03:30 SM: LED unlocked by non-secure world
+00:03:30 [DEMO] LED unlocked - keystroke feedback enabled
+00:03:30 [DEMO] [+   0ms] Key 'H' DOWN (char 1/14)
+00:03:30 SM: Blue LED turned ON
+00:03:30 [DEMO] [+ 243ms] Key 'H' UP
+00:03:30 SM: Blue LED turned OFF
+00:03:30 [DEMO] [+ 292ms] Key 'H' UP
+00:03:30 SM: Blue LED turned OFF
+00:03:31 [DEMO] [+ 437ms] Key 'o' DOWN (char 2/14)
+00:03:31 SM: Blue LED turned ON
+00:03:31 [DEMO] [+ 524ms] Key 'o' UP
+00:03:31 SM: Blue LED turned OFF
+00:03:31 [DEMO] [+ 542ms] Key 't' DOWN (char 3/14)
+00:03:31 SM: Blue LED turned ON
+00:03:31 [DEMO] [+ 609ms] Key 't' UP
+00:03:31 SM: Blue LED turned OFF
+00:03:31 [DEMO] [+ 986ms] Key 'b' DOWN (char 4/14)
+00:03:31 SM: Blue LED turned ON
+00:03:31 [DEMO] [+1031ms] Key 'b' UP
+00:03:31 SM: Blue LED turned OFF
+00:03:31 [DEMO] [+1232ms] Key 'r' DOWN (char 5/14)
+00:03:31 SM: Blue LED turned ON
+00:03:32 [DEMO] [+1279ms] Key 'r' UP
+00:03:32 SM: Blue LED turned OFF
+00:03:32 [DEMO] [+1316ms] Key 'e' DOWN (char 6/14)
+00:03:32 SM: Blue LED turned ON
+00:03:32 [DEMO] [+1363ms] Key 'e' UP
+00:03:32 SM: Blue LED turned OFF
+00:03:32 [DEMO] [+1461ms] Key 'a' DOWN (char 7/14)
+00:03:32 SM: Blue LED turned ON
+00:03:32 [DEMO] [+1534ms] Key 'a' UP
+00:03:32 SM: Blue LED turned OFF
+00:03:32 [DEMO] [+1686ms] Key 'k' DOWN (char 8/14)
+00:03:32 SM: Blue LED turned ON
+00:03:32 [DEMO] [+1748ms] Key 'k' UP
+00:03:32 SM: Blue LED turned OFF
+00:03:32 [DEMO] [+2004ms] Key 'f' DOWN (char 9/14)
+00:03:32 SM: Blue LED turned ON
+00:03:32 [DEMO] [+2063ms] Key 'f' UP
+00:03:32 SM: Blue LED turned OFF
+00:03:32 [DEMO] [+2080ms] Key 'a' DOWN (char 10/14)
+00:03:32 SM: Blue LED turned ON
+00:03:32 [DEMO] [+2171ms] Key 'a' UP
+00:03:32 SM: Blue LED turned OFF
+00:03:33 [DEMO] [+2285ms] Key 's' DOWN (char 11/14)
+00:03:33 SM: Blue LED turned ON
+00:03:33 [DEMO] [+2357ms] Key 's' UP
+00:03:33 SM: Blue LED turned OFF
+00:03:33 [DEMO] [+2511ms] Key 't' DOWN (char 12/14)
+00:03:33 SM: Blue LED turned ON
+00:03:33 [DEMO] [+2565ms] Key 't' UP
+00:03:33 SM: Blue LED turned OFF
+00:03:33 [DEMO] [+2773ms] Key '0' DOWN (char 13/14)
+00:03:33 SM: Blue LED turned ON
+00:03:33 [DEMO] [+2842ms] Key '0' UP
+00:03:33 SM: Blue LED turned OFF
+00:03:33 [DEMO] [+3009ms] Key '1' DOWN (char 14/14)
+00:03:33 SM: Blue LED turned ON
+00:03:33 [DEMO] [+3074ms] Key '1' UP
+00:03:33 SM: Blue LED turned OFF
+00:03:33 [DEMO] Keystroke simulation complete, locking LED...
+00:03:33 SM: LED locked by non-secure world
+00:03:33 [DEMO] Performing final unlock/blink/lock cycle
+00:03:33 [BLINK] Starting LED blink with unlock/lock cycle
+00:03:33 SM: LED unlocked by non-secure world
+00:03:33 SM: Blue LED turned ON
+00:03:33 [BLINK] LED ON (hardware)
+00:03:34 SM: Blue LED turned OFF
+00:03:34 [BLINK] LED OFF (hardware)
+00:03:34 SM: LED locked by non-secure world
+00:03:34 === Cache Side-Channel Vulnerable Demo Complete ===
+00:03:34 
+00:03:34 Waiting 2 seconds before attestation test...
+00:03:36 === Testing Remote Attestation ===
+00:03:36 Generated nonce: 216159053751
+00:03:36 Requesting attestation from Secure Monitor...
+00:03:36 SM: Attestation request received with nonce 216159053751
+00:03:36 SM: Measured applet code: e293ea77ade45b8e
+00:03:36 SM: Generated WOTS signature (512 bytes)
+00:03:36 SM: Attestation response written (556 bytes total)
+00:03:36 SUCCESS: Attestation response received!
+00:03:36 Applet Measurement: e293ea77ade45b8e1674f2824ca8ce1cc3308d46176207d470d8da2a4766bc0d
+00:03:36 Nonce (echo): 216159053751
+00:03:36 Signature Length: 512 bytes
+00:03:36 Signature (first 32 bytes): 9ae471c0fe678278913d153f7a58b7d698764cb9be3fd2a7d89ed79590f5cdb5
+00:03:36 Nonce verified - no replay attack detected
+00:03:36 WOTS signature VALID - applet is trusted!
+00:03:36 This measurement should be compared against a known-good value
+00:03:36 In a real system, the nonsecure OS would reject untrusted applets
+00:03:36 === Remote Attestation Test Complete ===
+00:03:36 supervisor is about to yield back
+00:03:36 SM stopped mode:SYS sp:0x8089feec lr:0x8019a548 pc:0x8019aa74 ns:true err:<nil> 
+   r0:00000000  r1:00000000  r2:00000001  r3:00000000
+   r4:00000000  r5:80804098  r6:0000000c  r7:8089feb0
+   r8:00000000  r9:00000001 r10:80806128 r11:803d96e0 cpsr:600001d6 (MON)
+  r12:00000073  sp:8089feec  lr:8019a548  pc:8019aa74 spsr:600001df (SYS)
+00:03:36 SM loaded kernel addr:0x80000000 entry:0x80088d60 size:5645405
+00:03:36 SM re-launching kernel with TrustZone restrictions
+00:03:36 SM starting mode:SYS sp:0x00000000 pc:0x80088d60 ns:true
+00:03:36 tamago/arm (go1.24.6) • system/supervisor (Non-secure:true)
+00:03:36 supervisor is about to perform hardware key derivation
+00:03:36 SM trapped Non-secure data abort pc:0x80011a94
+00:03:36 
+   r0:02280000  r1:8085a3a0  r2:ffffffff  r3:00000c00
+   r4:00000000  r5:80804098  r6:0000000c  r7:8085aeb0
+   r8:00000007  r9:00000001 r10:80806128 r11:8038140d cpsr:200001d6 (MON)
+  r12:00000073  sp:8085aeb8  lr:80187830  pc:80011a9c spsr:200001df (SYS)
+00:03:37 SM stopped mode:SYS sp:0x8085aeb8 lr:0x80187830 pc:0x80011a9c ns:true err:<nil> 
+   r0:02280000  r1:8085a3a0  r2:ffffffff  r3:00000c00
+   r4:00000000  r5:80804098  r6:0000000c  r7:8085aeb0
+   r8:00000007  r9:00000001 r10:80806128 r11:8038140d cpsr:200001d6 (MON)
+  r12:00000073  sp:8085aeb8  lr:80187830  pc:80011a9c spsr:200001df (SYS)
+00:03:37 SM in Secure World is about to perform key derivation
+00:03:37 SM in Secure World successfully derived key (66e94bd4ef8a2c3b884cfa59ca342b2e)
